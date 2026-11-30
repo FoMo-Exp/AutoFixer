@@ -245,6 +245,7 @@ is [ADR-0001](docs/adr/0001-forgepilot-governance-and-threat-model.md).
 | [Run target authority](docs/contracts/run-target-authority-v1.md) | Trusted task baseline, approved checkout/delivery credentials, and the start/step dispatch re-check |
 | [Protected-path authority](docs/contracts/protected-path-authority-v1.md) | Complete-set, target-aware authorization for HTTP, SSE, artifacts, approvals, memory and delivery |
 | [Multi-repository rollout gate](docs/multi-repository-rollout-gate-v1.md) | DAT-288 acceptance evidence, blockers, controlled rollout, rollback and audit plan |
+| [Multi-repository runtime acceptance](docs/multi-repository-runtime-acceptance-v1.md) | DAT-297 two-provider acceptance run: evidence per surface, automated vs real environment, remaining execution and delivery blockers |
 | [First-run and controlled-delivery runbook](docs/first-run-controlled-delivery.md) | Operator setup, diagnostics, reviewed delivery, reconciliation, and PR observation |
 | [Service integration operations runbook](docs/service-integration-operations.md) | Administrator initialization, safe credential references, status, rotation, deactivation, and recovery |
 | [Real-model distillation verification pack](docs/real-model-distillation-verification.md) | Isolated trusted-outcome → gateway → candidate verification, evidence document, and the blocked real-provider prerequisites |
