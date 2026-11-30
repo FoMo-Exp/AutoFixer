@@ -43,7 +43,7 @@ the observed output of an actual run, not a projection.
 | ---------------------------------------------------------------------------------------------- | ------------------------------- |
 | `npm run lint`                                                                                 | pass, no findings               |
 | `npm run typecheck`                                                                            | pass, no diagnostics            |
-| `npm run format:check`                                                                         | pass (see §7 for the final run) |
+| `npm run format:check`                                                                         | pass                            |
 | `npx vitest run test/multi-repository-runtime-acceptance.test.ts`                               | 10/10 pass                      |
 | `npx vitest run test/multi-repository-runtime-acceptance.test.ts test/repository-set-change-http.test.ts test/repository-set-change.test.ts test/authorization-context.test.ts test/protected-path-authority.test.ts test/protected-path-collab-authority.test.ts test/run-target-dispatch.test.ts test/run-targets.test.ts test/authorization-observability.test.ts test/authorization-status-http.test.ts test/task-target-http.test.ts` | 11 files, 150/150 pass |
 

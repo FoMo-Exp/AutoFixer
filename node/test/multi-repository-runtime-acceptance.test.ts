@@ -24,8 +24,9 @@
  *   executed against a second repository in this build. This suite pins the
  *   refusal so a later change cannot silently widen it, and the acceptance
  *   report records it as a blocker rather than a pass;
- * - a confirmed loss on B, unknown evidence on B, B leaving the set and a
- *   stale create are four distinct refusals; none is repaired by a restart;
+ * - a confirmed loss on B, unknown evidence on B, the workspace's own
+ *   repository leaving the set, and a stale create are four distinct
+ *   refusals; none is repaired by a restart;
  * - another tenant cannot enumerate the target list or create a task.
  *
  * Real OAuth browsers, a real deployment and a rolling upgrade are out of
