@@ -37,6 +37,18 @@ change is `node/test/repository-set-change-http.test.ts` §
 > rehearsal and the release decision remain open, and nothing here enables the
 > gate.
 
+> **DAT-297 update (2026-11-30).** The runtime acceptance run over a
+> two-provider workspace is recorded in
+> [multi-repository-runtime-acceptance-v1.md](multi-repository-runtime-acceptance-v1.md).
+> Target selection, whole-set authorization, revocation, unknown evidence, set
+> changes, SSE, the legacy seam, worker steps, restart and mixed-version guards
+> are verified automatedly. The run does **not** pass a controlled opening: the
+> execution plane (`dsh`) and the delivery scope still accept only
+> `github:FoMo-Exp/AutoFixer`, so a run or provider write against a second
+> repository cannot execute; removal/rollback and real-deployment evidence
+> remain outstanding. The gate stays closed, and blockers 1–3 below remain in
+> force.
+
 > **DAT-294 update (2026-11-28).** Every protected runtime path now consumes
 > that context
 > ([protected-path-authority-v1.md](contracts/protected-path-authority-v1.md)):
